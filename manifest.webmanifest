@@ -27,6 +27,10 @@
       "accept": {
         "application/vnd.openxmlformats-officedocument.presentationml.presentation": [
           ".pptx"
+        ],
+        "application/octet-stream": [
+          ".pitchbro",
+          ".bro"
         ]
       }
     }
